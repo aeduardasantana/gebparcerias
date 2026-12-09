@@ -16,6 +16,10 @@
     academia: 'Universidade Corporativa / Academia Digital Própria',
     vitrine: 'Vitrine Educacional Personalizada',
     saude: 'Licenciamento Comercial de Saúde Digital',
+    'corp-saude': 'Telessaúde corporativa',
+    'corp-bolsas': 'Bolsas de estudo corporativas',
+    'corp-universidade': 'Universidade corporativa',
+    'corp-institucional': 'Parceria institucional',
     geral: 'Avaliar meu objetivo / outra parceria'
   };
   if (navButton && nav) {

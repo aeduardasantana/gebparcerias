@@ -17,6 +17,8 @@ jobs:
     name: Publicar site na Locaweb
     runs-on: ubuntu-latest
     steps:
+      - name: Obter arquivos
+        uses: actions/checkout@v4
       - name: Pre-deploy SEO audit
         env:
           SITE_DIR: "."
@@ -51,8 +53,6 @@ jobs:
           if errors: sys.exit(1)
           print("Pre-deploy SEO checks passed")
           PY
-      - name: Obter arquivos
-        uses: actions/checkout@v4
       - name: Publicar por FTP
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
         with:
